@@ -1,0 +1,1 @@
+{"description":"VOID SWARM — an original neon arena shooter, entry for make.fun best-arcade-game-20261201-2000","license":"MIT","name":"void-swarm","private":true,"scripts":{"hand-in":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
